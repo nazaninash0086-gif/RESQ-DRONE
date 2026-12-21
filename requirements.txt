@@ -1,0 +1,6 @@
+# Python dependencies used by RESQ-DRONE (system packages preferred on Ubuntu 24.04)
+# ROS 2 Jazzy, Gazebo Sim (gz sim 8) and ros_gz_* are installed via apt (not pip).
+numpy>=1.26
+opencv-python>=4.6; platform_system=="Linux" and python_version>="0"  # optional fallback; system python3-opencv preferred
+Pillow>=10.0
+# tkinter is provided by python3-tk system package

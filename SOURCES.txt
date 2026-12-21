@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+config/perception.yaml
+launch/perception.launch.py
+resource/resq_drone_perception
+resq_drone_perception/__init__.py
+resq_drone_perception/detector_stub.py
+resq_drone_perception/event_manager.py
+resq_drone_perception/world_markers.py
+resq_drone_perception.egg-info/PKG-INFO
+resq_drone_perception.egg-info/SOURCES.txt
+resq_drone_perception.egg-info/dependency_links.txt
+resq_drone_perception.egg-info/entry_points.txt
+resq_drone_perception.egg-info/requires.txt
+resq_drone_perception.egg-info/top_level.txt
+resq_drone_perception.egg-info/zip-safe

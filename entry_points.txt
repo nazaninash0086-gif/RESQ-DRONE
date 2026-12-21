@@ -1,0 +1,4 @@
+[console_scripts]
+detector_stub = resq_drone_perception.detector_stub:main
+event_manager = resq_drone_perception.event_manager:main
+world_markers = resq_drone_perception.world_markers:main
